@@ -3,7 +3,7 @@
 `include "rf_profiles.vh"
 
 // Reference Integration Adapter showing how an external custom geometry engine
-// (such as FPGA_Motion_System's rtl/render/member_a/geometry_top.v) plugs directly
+// (such as FPGA_Motion_System's rtl/render/geometry/geometry_top.v) plugs directly
 // into rf_render_system via USE_EXTERNAL_TRI_STREAM=1 + ENABLE_AUX_PASS=1,
 // without modifying the framework internals.
 module maze_adapter_example #(

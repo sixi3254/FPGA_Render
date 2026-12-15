@@ -1,0 +1,30 @@
+# Generated Vivado projects, builds and simulations
+/output/
+/vivado/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.pb
+*.xpr
+*.dcp
+*.bit
+*.rpt
+*.rpx
+*.str
+*.backup.*
+*.tmp
+*.bak
+/clockInfo.txt
+/tight_setup_hold_pins.txt
+
+# Local environments and editor settings
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
